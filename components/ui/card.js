@@ -1,0 +1,2 @@
+export const Card = ({ children, ...props }) => <div className='bg-white shadow rounded' {...props}>{children}</div>;
+export const CardContent = ({ children }) => <div className='p-4'>{children}</div>;
